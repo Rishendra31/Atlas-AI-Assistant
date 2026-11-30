@@ -1,0 +1,6 @@
+{
+  "prompt_id": "receipt_extractor",
+  "version": "v1.0.0",
+  "label": "Receipt Extractor",
+  "description": "Vision receipt extraction into ReceiptDetails fields"
+}

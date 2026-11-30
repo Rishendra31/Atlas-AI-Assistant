@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.egg-info/
+.ruff_cache/
+.env
+data/users.json
+data/conversations.json
+docs/_pdf/
+docs/SYSTEM_SCHEMATIC.render.md
+logs/trace.jsonl
+*.pyc
+.DS_Store

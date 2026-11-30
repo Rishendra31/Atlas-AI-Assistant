@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-control-panel"
+version = "0.3.0"
+description = "Module 03 capstone — prompt-engineering chatbot built on the Module 02 LLM control panel"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.40",
+    "langchain>=1.0",
+    "langchain-openai>=1.4.1",
+    "langchain-anthropic>=1.5.3",
+    "langchain-groq>=0.3",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.8",
+]
+docs = [
+    "markdown>=3.5",
+    "pygments>=2.17",
+    "weasyprint>=62",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+# Tooling guide for students: docs/PROJECT_TOOLING.md

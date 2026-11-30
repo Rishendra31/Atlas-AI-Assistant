@@ -1,0 +1,6 @@
+{
+  "prompt_id": "support_triage",
+  "version": "v1.1.0",
+  "label": "Support Triage (Billing Policy)",
+  "description": "Adds duplicate-charge verification and high-value refund escalation"
+}

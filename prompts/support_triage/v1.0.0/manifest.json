@@ -1,0 +1,6 @@
+{
+  "prompt_id": "support_triage",
+  "version": "v1.0.0",
+  "label": "Support Triage",
+  "description": "Initial ShopEasy support ticket classifier"
+}

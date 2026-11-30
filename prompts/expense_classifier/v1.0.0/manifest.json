@@ -1,0 +1,6 @@
+{
+  "prompt_id": "expense_classifier",
+  "version": "v1.0.0",
+  "label": "Expense Classifier",
+  "description": "Zero-shot expense categorization with explicit policy"
+}

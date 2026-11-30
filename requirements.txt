@@ -1,0 +1,3 @@
+# Legacy requirements file — prefer: make install (reads pyproject.toml)
+# Full guide: docs/PROJECT_TOOLING.md
+-e ".[dev]"
